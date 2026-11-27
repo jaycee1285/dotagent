@@ -10,3 +10,4 @@
 # Ignore hidden directories.
 .*/
 **/.*/
+scratchpad.md
